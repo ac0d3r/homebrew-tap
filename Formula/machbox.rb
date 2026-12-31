@@ -1,9 +1,9 @@
 class Machbox < Formula
   desc "Lightweight macOS malware analysis sandbox"
   homepage "https://github.com/ac0d3r/machbox"
-  url "https://github.com/ac0d3r/machbox/releases/download/v0.3.6/machbox-darwin-arm64"
-  sha256 "353ac1bdd729d2ba418d9dbabd41fac3e534039598f5348cb49894ea750ed187"
-  version "0.3.6"
+  url "https://github.com/ac0d3r/machbox/releases/download/v0.4.0/machbox-darwin-arm64"
+  sha256 "d81f4d15f04b36048713e8ef2a11e8f489dbb91c6129d9d952b7d3bfd1444f2f"
+  version "0.4.0"
   license "Apache-2.0"
 
   depends_on :macos
